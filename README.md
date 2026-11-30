@@ -68,10 +68,30 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 	4. extrude the sketch.
 
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
+<img width="961" height="516" alt="Screenshot 2026-11-30 155021" src="https://github.com/user-attachments/assets/2ebb4a69-626c-4f3c-aaef-534e31c79930" />
+
+
+<img width="806" height="547" alt="Screenshot 2026-11-30 155117" src="https://github.com/user-attachments/assets/addfd47d-3914-4130-aab8-f910af6aa8f0" />
+
+
+<img width="895" height="313" alt="Screenshot 2026-11-30 155132" src="https://github.com/user-attachments/assets/352d3ef8-d6e5-45d4-93ed-f3d010e91b1c" />
+
+
+<img width="808" height="506" alt="Screenshot 2026-11-30 155142" src="https://github.com/user-attachments/assets/2d5c66ad-fab7-4c9e-876e-c96024982de5" />
+
+
+
+<img width="750" height="508" alt="Screenshot 2026-11-30 155207" src="https://github.com/user-attachments/assets/6f00cc1a-6963-4d96-a360-210868a300f1" />
+
+
+<img width="565" height="561" alt="Screenshot 2026-11-30 155246" src="https://github.com/user-attachments/assets/4d3e7097-98ab-446d-aa90-2392042edecd" />
+
+<img width="758" height="694" alt="Screenshot 2026-11-30 155318" src="https://github.com/user-attachments/assets/c92d8c6a-d810-4173-b6b1-196111cc3e84" />
+
 
 ## OUTPUT
-<img width="942" height="667" alt="Screenshot 2026-11-30 135941" src="https://github.com/user-attachments/assets/0d88c444-1059-4d5d-9757-6bf1616c1cf5" />
+<img width="1087" height="769" alt="Screenshot 2026-11-30 155607" src="https://github.com/user-attachments/assets/4db4b6a3-e281-44a7-a4b4-69a0115d66fe" />
+
 
 
 ## RESULT: 
